@@ -14,7 +14,7 @@ I do bug bounty research on HackerOne and Bugcrowd. I have no accepted bounty ye
 
 ## Research repositories
 
-Each repository has a short write-up, a test or lab, and CI. They contain no real company names and no live targets.
+Each repository has a short write-up and, where it fits, a lab with tests and CI. They contain no real company names and no live targets.
 
 | Repository | Topic |
 |---|---|
@@ -31,6 +31,8 @@ Each repository has a short write-up, a test or lab, and CI. They contain no rea
 | [Security-Recon-Research](https://github.com/Chetan-Biranje/Security-Recon-Research) | Reconnaissance methods |
 | [Linux-Security-Research](https://github.com/Chetan-Biranje/Linux-Security-Research) | Linux and container hardening |
 | [Digital-Forensics-Research](https://github.com/Chetan-Biranje/Digital-Forensics-Research) | Digital forensics |
+| [CVE-Analysis-Notes](https://github.com/Chetan-Biranje/CVE-Analysis-Notes) | Defensive write-ups of public CVEs |
+| [Bug-Bounty-Report-Templates](https://github.com/Chetan-Biranje/Bug-Bounty-Report-Templates) | Report template and evidence checklists |
 | [Python-Security-Utilities](https://github.com/Chetan-Biranje/Python-Security-Utilities) | Small Python security tools |
 
 The index is in [SHADEX-Research-Portfolio](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio).
