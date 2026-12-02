@@ -10,19 +10,26 @@
   <a href="https://x.com/Chetan_Biranje">X</a>
 </p>
 
-I study how web applications and APIs enforce access control across accounts and organizations. My research notes pair a security rule with a small implementation and tests that show what it enforces.
+**Research focus** · Web & API Security · AppSec · DevSecOps
+
+I study how applications enforce access control across accounts and organizations. My research notes connect each security rule to an implementation and the tests that verify it.
+
+[Case study](#case-study) · [Research areas](#research-areas) · [Research notes](#research-notes) · [Repositories](#repositories) · [Achievements](#achievements)
 
 ---
 
-## Featured research
+## Case study
 
 ### Who can change a project in a multi-tenant API?
 
-> When an API denies a project edit, what should the test check besides the response status?
+> [!NOTE]
+> **Verification rule:** A denied write must leave the stored project name and archive state unchanged.
 
-The Python and SQLite demo covers 12 role/action combinations across two fictional organizations. Its tests inspect the stored record after denied writes to verify that the project name and archive state stay unchanged.
+**Test environment** · `Python` · `SQLite` · `GitHub Actions`
 
-| Explore the case study | What you’ll find |
+The demo tests **12 role and action combinations** across two fictional organizations. It checks the response status and the resulting database state.
+
+| Evidence | What it shows |
 | --- | --- |
 | [Research note](research/multi-tenant-api-authorization-review.md) | Permission matrix and server-side review checks |
 | [Python demo and tests](research/api-authorization-demo/) | Authorization logic and database assertions |
@@ -30,7 +37,7 @@ The Python and SQLite demo covers 12 role/action combinations across two fiction
 | [Medium article](https://chetanbiranje.medium.com/what-should-an-api-authorization-test-assert-after-a-denied-request-f96a7b3f95bc) | Why a denied response alone gives an incomplete test |
 
 <details>
-<summary>See the permissions tested in the demo</summary>
+<summary>Open the permission matrix</summary>
 
 | Caller | Read | Rename | Archive |
 | --- | --- | --- | --- |
@@ -41,7 +48,7 @@ The Python and SQLite demo covers 12 role/action combinations across two fiction
 
 </details>
 
-## Research interests
+## Research areas
 
 | Area | Questions I work on |
 | --- | --- |
@@ -53,12 +60,12 @@ The Python and SQLite demo covers 12 role/action combinations across two fiction
 
 I do bug bounty research on HackerOne and Bugcrowd and am learning digital forensics and incident response.
 
-## Writing & reporting
+## Research notes
 
 - [My first bug bounty report was a duplicate. Here is what I changed.](https://chetanbiranje.medium.com/my-first-bug-bounty-report-was-a-duplicate-here-is-what-i-changed-0ca0e3d234ed)
 - [Bug bounty report template](research/bug-bounty-report-template.md)
 
-## Research repositories
+## Repositories
 
 [Open the SHADEX Research Portfolio](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio)
 
@@ -86,7 +93,7 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 
 </details>
 
-## GitHub achievements
+## Achievements
 
 <p align="center">
   <a href="https://github.com/Chetan-Biranje?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="60" height="60" alt="Pull Shark ×2"></a>
@@ -99,4 +106,4 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 
 ## Responsible disclosure
 
-I follow each program’s disclosure rules and keep unpublished report details private. The featured case study uses fictional organizations and synthetic data.
+> I follow each program’s disclosure rules and keep unpublished report details private. The case study uses fictional organizations and synthetic data.
