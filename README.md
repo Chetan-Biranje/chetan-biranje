@@ -27,9 +27,20 @@
 <img width="48%" src="https://streak-stats.demolab.com?user=Chetan-Biranje&amp;background=080F1D&amp;ring=39D9FF&amp;fire=39D9FF&amp;currStreakLabel=39D9FF&amp;sideLabels=C6D9EB&amp;dates=829AB7&amp;currStreakNum=C6D9EB&amp;sideNums=C6D9EB&amp;border=25445C" alt="Contribution streak">
 </p>
 <p align="center">
-<img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chetan-Biranje&amp;layout=compact&amp;bg_color=080F1D&amp;title_color=39D9FF&amp;text_color=C6D9EB&amp;border_color=25445C" alt="Most used languages">
-<img width="58%" src="https://github-readme-activity-graph.vercel.app/graph?username=Chetan-Biranje&amp;bg_color=080F1D&amp;color=39D9FF&amp;line=1793D1&amp;point=C6D9EB&amp;hide_border=true" alt="Contribution activity graph">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chetan-Biranje&amp;layout=compact&amp;bg_color=080F1D&amp;title_color=39D9FF&amp;text_color=C6D9EB&amp;border_color=25445C" alt="Most used languages">
+<img width="48%" src="https://github-readme-activity-graph.vercel.app/graph?username=Chetan-Biranje&amp;bg_color=080F1D&amp;color=39D9FF&amp;line=1793D1&amp;point=C6D9EB&amp;hide_border=true" alt="Contribution activity graph">
 </p>
+
+## Achievements
+
+<p align="center">
+  <a href="https://github.com/Chetan-Biranje?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="60" height="60" alt="Pull Shark ×2"></a>
+  <a href="https://github.com/Chetan-Biranje?achievement=pair-extraordinaire&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="60" height="60" alt="Pair Extraordinaire"></a>
+  <a href="https://github.com/Chetan-Biranje?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="60" height="60" alt="YOLO"></a>
+  <a href="https://github.com/Chetan-Biranje?achievement=quickdraw&amp;tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="60" height="60" alt="Quickdraw"></a>
+</p>
+
+[Pull Shark ×2 · Pair Extraordinaire · YOLO · Quickdraw](https://github.com/Chetan-Biranje?tab=achievements)
 
 <details>
 <summary>Research portfolio and case studies</summary>
@@ -117,16 +128,6 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 
 </details>
 
-## Achievements
-
-<p align="center">
-  <a href="https://github.com/Chetan-Biranje?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="60" height="60" alt="Pull Shark ×2"></a>
-  <a href="https://github.com/Chetan-Biranje?achievement=pair-extraordinaire&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="60" height="60" alt="Pair Extraordinaire"></a>
-  <a href="https://github.com/Chetan-Biranje?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="60" height="60" alt="YOLO"></a>
-  <a href="https://github.com/Chetan-Biranje?achievement=quickdraw&amp;tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="60" height="60" alt="Quickdraw"></a>
-</p>
-
-[Pull Shark ×2 · Pair Extraordinaire · YOLO · Quickdraw](https://github.com/Chetan-Biranje?tab=achievements)
 
 ## `❯ cat disclosure-policy.md`
 
@@ -134,3 +135,5 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 
 
 </details>
+
+<p align="center"><img src="assets/demo-metal-footer.svg" width="960" alt="ShadeX metallic blue footer"></p>
