@@ -1,5 +1,7 @@
-<h1 align="center">ShadeX</h1>
-<p align="center"><strong>Chetan Biranje · Cybersecurity Researcher</strong></p>
+<p align="center">
+  <img src="assets/shadex-research-banner.svg" alt="ShadeX · Cybersecurity Researcher · Web and API Security, AppSec and DevSecOps" width="960">
+</p>
+<p align="center"><strong>Chetan Biranje</strong></p>
 <p align="center">
   <a href="https://chetanbiranje.vercel.app/">Portfolio</a> ·
   <a href="https://chetanbiranje.medium.com/">Medium</a> ·
@@ -10,7 +12,11 @@
 
 I study how web applications and APIs enforce access control across accounts and organizations. My research notes pair a security rule with a small implementation and tests that show what it enforces.
 
-## Featured case study · API authorization
+---
+
+## Featured research
+
+### Who can change a project in a multi-tenant API?
 
 > When an API denies a project edit, what should the test check besides the response status?
 
@@ -82,7 +88,7 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 
 ## GitHub achievements
 
-<p>
+<p align="center">
   <a href="https://github.com/Chetan-Biranje?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="60" height="60" alt="Pull Shark ×2"></a>
   <a href="https://github.com/Chetan-Biranje?achievement=pair-extraordinaire&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="60" height="60" alt="Pair Extraordinaire"></a>
   <a href="https://github.com/Chetan-Biranje?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="60" height="60" alt="YOLO"></a>
