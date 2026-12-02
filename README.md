@@ -42,6 +42,9 @@
 
 [Pull Shark ×2 · Pair Extraordinaire · YOLO · Quickdraw](https://github.com/Chetan-Biranje?tab=achievements)
 
+<details>
+<summary><strong>Research Portfolio &amp; Case Studies</strong></summary>
+
 ## Research Portfolio
 
 **Research focus** · Web & API Security · AppSec · DevSecOps
@@ -132,7 +135,6 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 
 > I follow each program’s disclosure rules and keep unpublished report details private. The case study uses fictional organizations and synthetic data.
 
-
-
+</details>
 
 <p align="center"><img src="assets/demo-metal-footer.svg" width="960" alt="ShadeX metallic blue footer"></p>
