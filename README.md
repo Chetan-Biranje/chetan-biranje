@@ -1,20 +1,37 @@
-# Chetan Biranje (Shadex)
+# ShadeX · Chetan Biranje
 
-Cybersecurity researcher. I work on web and API security, mainly access control, OAuth/OIDC and business logic flaws.
+**Cybersecurity Researcher · Web & API Security · AppSec & DevSecOps**
 
-I do bug bounty research on HackerOne and Bugcrowd. I have no accepted bounty yet, and I only publish what I can back with evidence.
+I research how applications enforce access control, especially across accounts and organizations. I document the security rule, model it in a small demo, and write tests that show what the application actually enforces.
 
-## What I work on
+[Portfolio](https://chetanbiranje.vercel.app/) · [Medium](https://chetanbiranje.medium.com/) · [LinkedIn](https://www.linkedin.com/in/chetanbiranje) · [HackerOne](https://hackerone.com/chetanbiranje) · [X](https://x.com/Chetan_Biranje)
 
-- Web and API authorization: IDOR, BOLA, BFLA
-- OAuth 2.0 and OpenID Connect: redirect handling, state, token validation
-- Business logic flaws in payment and trading flows
-- Application security, DevSecOps and secure coding
-- Digital forensics and incident response (learning)
+## Start with a case study
 
-## Research repositories
+### Who can change a project in a multi-tenant API?
 
-Each repository has a short write-up and, where it fits, a lab with tests and CI. They contain no real company names and no live targets.
+The demo models four caller types across two fictional organizations. The test suite checks all 12 role/action combinations and verifies that rejected edits leave the stored project unchanged.
+
+[Read the research note](research/multi-tenant-api-authorization-review.md) · [Browse the Python demo](research/api-authorization-demo/) · [View the CI result](https://github.com/Chetan-Biranje/Chetan-Biranje/actions/runs/46970504429)
+
+## Research interests
+
+| Area | Questions I work on |
+| --- | --- |
+| API authorization | How should object ownership and action permissions be enforced? |
+| OAuth and OpenID Connect | Where should applications verify state, redirect destinations, and tokens? |
+| Business logic | Which rules have to hold across payment and trading workflows? |
+| DevSecOps | How can CI check security rules and keep workflow permissions scoped? |
+| Digital forensics | How can logs and other evidence support an incident timeline? |
+
+I do bug bounty research on HackerOne and Bugcrowd and am learning digital forensics and incident response.
+
+## Writing & reporting
+
+- [My first bug bounty report was a duplicate. Here is what I changed.](https://chetanbiranje.medium.com/my-first-bug-bounty-report-was-a-duplicate-here-is-what-i-changed-0ca0e3d234ed)
+- [Bug bounty report template](research/bug-bounty-report-template.md)
+
+## Repository index
 
 | Repository | Topic |
 |---|---|
@@ -37,14 +54,6 @@ Each repository has a short write-up and, where it fits, a lab with tests and CI
 
 The index is in [SHADEX-Research-Portfolio](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio).
 
-## Writing
+## Responsible disclosure
 
-- [My first bug bounty report was a duplicate. Here is what I changed.](https://chetanbiranje.medium.com/my-first-bug-bounty-report-was-a-duplicate-here-is-what-i-changed-0ca0e3d234ed)
-
-## Links
-
-[Medium](https://chetanbiranje.medium.com/) · [HackerOne](https://hackerone.com/chetanbiranje) · [LinkedIn](https://www.linkedin.com/in/chetanbiranje) · [X](https://x.com/Chetan_Biranje) · [Website](https://chetanbiranje.vercel.app/)
-
-## Disclosure
-
-I follow each program's policy. I do not publish details of reports that are open, duplicate or not yet disclosed.
+I follow each program’s disclosure rules and keep unpublished report details private. The featured case study uses fictional organizations and synthetic data.
