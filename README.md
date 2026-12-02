@@ -1,18 +1,27 @@
-# ShadeX · Chetan Biranje
+<h1 align="center">ShadeX</h1>
+<p align="center"><strong>Chetan Biranje · Cybersecurity Researcher</strong></p>
+<p align="center">
+  <a href="https://chetanbiranje.vercel.app/">Portfolio</a> ·
+  <a href="https://chetanbiranje.medium.com/">Medium</a> ·
+  <a href="https://www.linkedin.com/in/chetanbiranje">LinkedIn</a> ·
+  <a href="https://hackerone.com/chetanbiranje">HackerOne</a> ·
+  <a href="https://x.com/Chetan_Biranje">X</a>
+</p>
 
-**Cybersecurity Researcher · Web & API Security · AppSec & DevSecOps**
+I study how web applications and APIs enforce access control across accounts and organizations. My research notes pair a security rule with a small implementation and tests that show what it enforces.
 
-I research how applications enforce access control, especially across accounts and organizations. I document the security rule, model it in a small demo, and write tests that show what the application actually enforces.
+## Featured case study · API authorization
 
-[Portfolio](https://chetanbiranje.vercel.app/) · [Medium](https://chetanbiranje.medium.com/) · [LinkedIn](https://www.linkedin.com/in/chetanbiranje) · [HackerOne](https://hackerone.com/chetanbiranje) · [X](https://x.com/Chetan_Biranje)
+> When an API denies a project edit, what should the test check besides the response status?
 
-## Start with a case study
+The Python and SQLite demo covers 12 role/action combinations across two fictional organizations. Its tests inspect the stored record after denied writes to verify that the project name and archive state stay unchanged.
 
-### Who can change a project in a multi-tenant API?
-
-The demo models four caller types across two fictional organizations. The test suite checks all 12 role/action combinations and verifies that rejected edits leave the stored project unchanged.
-
-[Read the research note](research/multi-tenant-api-authorization-review.md) · [Browse the Python demo](research/api-authorization-demo/) · [View the CI result](https://github.com/Chetan-Biranje/Chetan-Biranje/actions/runs/46970504429)
+| Explore the case study | What you’ll find |
+| --- | --- |
+| [Research note](research/multi-tenant-api-authorization-review.md) | Permission matrix and server-side review checks |
+| [Python demo and tests](research/api-authorization-demo/) | Authorization logic and database assertions |
+| [GitHub Actions run](https://github.com/Chetan-Biranje/Chetan-Biranje/actions/runs/46970504429) | Passing CI run for the regression suite |
+| [Medium article](https://chetanbiranje.medium.com/what-should-an-api-authorization-test-assert-after-a-denied-request-f96a7b3f95bc) | Why a denied response alone gives an incomplete test |
 
 ## Research interests
 
@@ -31,7 +40,12 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 - [My first bug bounty report was a duplicate. Here is what I changed.](https://chetanbiranje.medium.com/my-first-bug-bounty-report-was-a-duplicate-here-is-what-i-changed-0ca0e3d234ed)
 - [Bug bounty report template](research/bug-bounty-report-template.md)
 
-## Repository index
+## Research repositories
+
+[Open the SHADEX Research Portfolio](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio)
+
+<details>
+<summary>Browse the full repository index</summary>
 
 | Repository | Topic |
 |---|---|
@@ -52,7 +66,7 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 | [Bug-Bounty-Report-Templates](https://github.com/Chetan-Biranje/Bug-Bounty-Report-Templates) | Report template and evidence checklists |
 | [Python-Security-Utilities](https://github.com/Chetan-Biranje/Python-Security-Utilities) | Small Python security tools |
 
-The index is in [SHADEX-Research-Portfolio](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio).
+</details>
 
 ## Responsible disclosure
 
