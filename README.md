@@ -1,14 +1,24 @@
-<p align="center">
-  <img src="terminal.svg" alt="ShadeX Arch Linux research terminal" width="960">
-</p>
-<p align="center"><strong>ShadeX · Chetan Biranje · Cybersecurity Researcher</strong></p>
-<p align="center">
-  <a href="https://chetanbiranje.vercel.app/">Portfolio</a> ·
-  <a href="https://chetanbiranje.medium.com/">Medium</a> ·
-  <a href="https://www.linkedin.com/in/chetanbiranje">LinkedIn</a> ·
-  <a href="https://hackerone.com/chetanbiranje">HackerOne</a> ·
-  <a href="https://x.com/Chetan_Biranje">X</a>
-</p>
+```text
+╭─ shadex@Researcher ~
+╰─❯ whoami
+
+    S H A D E X
+    Cybersecurity Researcher
+    Web & API Security | AppSec | DevSecOps
+
+╭─ shadex@Researcher ~
+╰─❯ neofetch
+    OS       : Arch Linux
+    Host     : Dell Latitude 3480
+    Focus    : Vulnerability Research
+    Workspace: Code-Raksha
+```
+**ShadeX · Chetan Biranje · Cybersecurity Researcher**
+[Portfolio](https://chetanbiranje.vercel.app/) ·
+  [Medium](https://chetanbiranje.medium.com/) ·
+  [LinkedIn](https://www.linkedin.com/in/chetanbiranje) ·
+  [HackerOne](https://hackerone.com/chetanbiranje) ·
+  [X](https://x.com/Chetan_Biranje)
 
 **Research focus** · Web & API Security · AppSec · DevSecOps
 
@@ -95,12 +105,7 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 
 ## `❯ achievements`
 
-<p align="center">
-  <a href="https://github.com/Chetan-Biranje?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="60" height="60" alt="Pull Shark ×2"></a>
-  <a href="https://github.com/Chetan-Biranje?achievement=pair-extraordinaire&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="60" height="60" alt="Pair Extraordinaire"></a>
-  <a href="https://github.com/Chetan-Biranje?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="60" height="60" alt="YOLO"></a>
-  <a href="https://github.com/Chetan-Biranje?achievement=quickdraw&amp;tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="60" height="60" alt="Quickdraw"></a>
-</p>
+
 
 [Pull Shark ×2 · Pair Extraordinaire · YOLO · Quickdraw](https://github.com/Chetan-Biranje?tab=achievements)
 
