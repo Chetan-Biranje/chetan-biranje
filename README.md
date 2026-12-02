@@ -4,11 +4,11 @@
 
 <p align="center"><img src="assets/demo-identity-3d.svg" width="960" alt="ShadeX · Chetan Biranje · Cybersecurity Researcher"></p>
 
-## Connect with me
+## `01` · Connect with me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-080F1D?style=for-the-badge&logo=firefox&logoColor=39D9FF)](https://chetanbiranje.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1793D1?style=for-the-badge)](https://www.linkedin.com/in/chetanbiranje) [![Medium](https://img.shields.io/badge/Medium-080F1D?style=for-the-badge&logo=medium&logoColor=39D9FF)](https://chetanbiranje.medium.com/) [![HackerOne](https://img.shields.io/badge/HackerOne-080F1D?style=for-the-badge&logo=hackerone&logoColor=39D9FF)](https://hackerone.com/chetanbiranje) [![X](https://img.shields.io/badge/X-080F1D?style=for-the-badge&logo=x&logoColor=39D9FF)](https://x.com/Chetan_Biranje)
+[![Portfolio](https://img.shields.io/badge/Portfolio-080F1D?style=for-the-badge&logo=firefox&logoColor=39D9FF)](https://chetanbiranje.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-080F1D?style=for-the-badge&logoColor=39D9FF)](https://www.linkedin.com/in/chetanbiranje) [![Medium](https://img.shields.io/badge/Medium-080F1D?style=for-the-badge&logo=medium&logoColor=39D9FF)](https://chetanbiranje.medium.com/) [![HackerOne](https://img.shields.io/badge/HackerOne-080F1D?style=for-the-badge&logo=hackerone&logoColor=39D9FF)](https://hackerone.com/chetanbiranje) [![X](https://img.shields.io/badge/X-080F1D?style=for-the-badge&logo=x&logoColor=39D9FF)](https://x.com/Chetan_Biranje)
 
-## About Me
+## `02` · About Me
 
 <img align="right" width="145" src="assets/demo-arch-3d.svg" alt="3D-style Arch Linux logo">
 
@@ -17,11 +17,11 @@
 - DevSecOps, secure coding and digital forensics learning.
 - Arch Linux research workstation.
 
-## Skills & Tools
+## `03` · Skills & Tools
 
 ![Linux](https://img.shields.io/badge/Arch_Linux-080F1D?style=flat-square&logo=archlinux&logoColor=39D9FF) ![Python](https://img.shields.io/badge/Python-080F1D?style=flat-square&logo=python&logoColor=39D9FF) ![Burp](https://img.shields.io/badge/Burp_Suite-080F1D?style=flat-square&logo=burpsuite&logoColor=39D9FF) ![Docker](https://img.shields.io/badge/Docker-080F1D?style=flat-square&logo=docker&logoColor=39D9FF) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-080F1D?style=flat-square&logo=githubactions&logoColor=39D9FF)
 
-## Stats
+## `04` · Stats
 
 <sub>Local snapshot cards and live streak. Full activity: <a href="https://github.com/Chetan-Biranje">GitHub profile</a>.</sub>
 
@@ -34,7 +34,7 @@
 <img width="48%" src="assets/demo-activity-local.svg" alt="Contribution snapshot">
 </p>
 
-## Achievements
+## `05` · Achievements
 
 <p align="center">
   <a href="https://github.com/Chetan-Biranje?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="60" height="60" alt="Pull Shark ×2"></a>
