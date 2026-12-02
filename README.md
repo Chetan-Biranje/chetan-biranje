@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="assets/shadex-research-banner.svg" alt="ShadeX · Cybersecurity Researcher · Web and API Security, AppSec and DevSecOps" width="960">
+  <img src="assets/shadex-command-center.svg" alt="ShadeX at a neon-blue cybersecurity command center" width="960">
 </p>
-<p align="center"><strong>Chetan Biranje</strong></p>
+<p align="center"><strong>ShadeX · Chetan Biranje · Cybersecurity Researcher</strong></p>
 <p align="center">
   <a href="https://chetanbiranje.vercel.app/">Portfolio</a> ·
   <a href="https://chetanbiranje.medium.com/">Medium</a> ·
