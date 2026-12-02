@@ -37,6 +37,11 @@ Each repository has a short write-up and, where it fits, a lab with tests and CI
 
 The index is in [SHADEX-Research-Portfolio](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio).
 
+## Featured research
+
+- [Multi-tenant API authorization demo](research/api-authorization-demo/) — Python and SQLite example with a role matrix and tests that verify database state after allowed and denied actions.
+- [Defensive API authorization review](research/multi-tenant-api-authorization-review.md) — Server-side checks and CI acceptance criteria for a fictional API.
+
 ## Writing
 
 - [My first bug bounty report was a duplicate. Here is what I changed.](https://chetanbiranje.medium.com/my-first-bug-bounty-report-was-a-duplicate-here-is-what-i-changed-0ca0e3d234ed)
