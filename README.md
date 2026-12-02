@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/shadex-command-center.svg" alt="ShadeX at a neon-blue cybersecurity command center" width="960">
+  <img src="terminal.svg" alt="ShadeX Arch Linux research terminal" width="960">
 </p>
 <p align="center"><strong>ShadeX · Chetan Biranje · Cybersecurity Researcher</strong></p>
 <p align="center">
@@ -14,11 +14,11 @@
 
 I study how applications enforce access control across accounts and organizations. My research notes connect each security rule to an implementation and the tests that verify it.
 
-[Case study](#case-study) · [Research areas](#research-areas) · [Research notes](#research-notes) · [Repositories](#repositories) · [Achievements](#achievements)
+
 
 ---
 
-## Case study
+## `❯ run authorization-tests`
 
 ### Who can change a project in a multi-tenant API?
 
@@ -48,7 +48,7 @@ The demo tests **12 role and action combinations** across two fictional organiza
 
 </details>
 
-## Research areas
+## `❯ cat research.md`
 
 | Area | Questions I work on |
 | --- | --- |
@@ -60,12 +60,12 @@ The demo tests **12 role and action combinations** across two fictional organiza
 
 I do bug bounty research on HackerOne and Bugcrowd and am learning digital forensics and incident response.
 
-## Research notes
+## `❯ ls research/`
 
 - [My first bug bounty report was a duplicate. Here is what I changed.](https://chetanbiranje.medium.com/my-first-bug-bounty-report-was-a-duplicate-here-is-what-i-changed-0ca0e3d234ed)
 - [Bug bounty report template](research/bug-bounty-report-template.md)
 
-## Repositories
+## `❯ ls repositories/`
 
 [Open the SHADEX Research Portfolio](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio)
 
@@ -93,7 +93,7 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 
 </details>
 
-## Achievements
+## `❯ achievements`
 
 <p align="center">
   <a href="https://github.com/Chetan-Biranje?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="60" height="60" alt="Pull Shark ×2"></a>
@@ -104,6 +104,6 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 
 [Pull Shark ×2 · Pair Extraordinaire · YOLO · Quickdraw](https://github.com/Chetan-Biranje?tab=achievements)
 
-## Responsible disclosure
+## `❯ cat disclosure-policy.md`
 
 > I follow each program’s disclosure rules and keep unpublished report details private. The case study uses fictional organizations and synthetic data.
