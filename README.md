@@ -23,6 +23,18 @@ The Python and SQLite demo covers 12 role/action combinations across two fiction
 | [GitHub Actions run](https://github.com/Chetan-Biranje/Chetan-Biranje/actions/runs/46970504429) | Passing CI run for the regression suite |
 | [Medium article](https://chetanbiranje.medium.com/what-should-an-api-authorization-test-assert-after-a-denied-request-f96a7b3f95bc) | Why a denied response alone gives an incomplete test |
 
+<details>
+<summary>See the permissions tested in the demo</summary>
+
+| Caller | Read | Rename | Archive |
+| --- | --- | --- | --- |
+| Viewer | Allowed | Denied | Denied |
+| Editor | Allowed | Allowed | Denied |
+| Admin | Allowed | Allowed | Allowed |
+| User outside the organization | Denied | Denied | Denied |
+
+</details>
+
 ## Research interests
 
 | Area | Questions I work on |
@@ -67,6 +79,17 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 | [Python-Security-Utilities](https://github.com/Chetan-Biranje/Python-Security-Utilities) | Small Python security tools |
 
 </details>
+
+## GitHub achievements
+
+<p>
+  <a href="https://github.com/Chetan-Biranje?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="60" height="60" alt="Pull Shark ×2"></a>
+  <a href="https://github.com/Chetan-Biranje?achievement=pair-extraordinaire&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="60" height="60" alt="Pair Extraordinaire"></a>
+  <a href="https://github.com/Chetan-Biranje?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="60" height="60" alt="YOLO"></a>
+  <a href="https://github.com/Chetan-Biranje?achievement=quickdraw&amp;tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="60" height="60" alt="Quickdraw"></a>
+</p>
+
+[Pull Shark ×2 · Pair Extraordinaire · YOLO · Quickdraw](https://github.com/Chetan-Biranje?tab=achievements)
 
 ## Responsible disclosure
 
