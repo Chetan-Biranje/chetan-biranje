@@ -46,7 +46,7 @@
 [Pull Shark ×2 · Pair Extraordinaire · YOLO · Quickdraw](https://github.com/Chetan-Biranje?tab=achievements)
 
 <details>
-<summary><strong>Research Portfolio &amp; Case Studies</strong></summary>
+<summary><strong>Security Research Portfolio &amp; Technical Publications</strong></summary>
 
 ## Research Portfolio
 
@@ -133,6 +133,49 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 
 </details>
 
+
+## Research Methodology
+
+The following workflow describes the intended approach for authorized security assessments and reproducible research.
+
+1. Establish scope, authorization and test boundaries.
+2. Map application architecture, trust boundaries and user roles.
+3. Identify security assumptions and formulate test cases.
+4. Validate findings in controlled environments with synthetic data.
+5. Document evidence, impact, root cause and remediation.
+6. Retest fixes and maintain regression tests.
+
+## Technical Research Focus
+
+| Domain | Research topics |
+| --- | --- |
+| Web & API security | OWASP Top 10, BOLA, BFLA, IDOR, session management |
+| Identity & access | OAuth 2.0, OpenID Connect, JWT validation, RBAC |
+| Application security | Threat modeling, secure code review, business logic |
+| DevSecOps | SAST, DAST, dependency scanning, CI/CD permissions |
+| Digital forensics | Evidence handling, log analysis and incident timelines |
+| Vulnerability research | Public CVE analysis, reproducibility and remediation |
+
+## Research Resources
+
+- [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
+- [OWASP API Security](https://owasp.org/www-project-api-security/)
+- [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/)
+- [MITRE CWE](https://cwe.mitre.org/)
+- [NIST National Vulnerability Database](https://nvd.nist.gov/)
+
+## Research Documentation Standard
+
+Research reports should include scope, environment, reproduction conditions, observed and expected behavior, evidence, impact, remediation and verification status. Confidential program information and credentials must not appear in public artifacts.
+
+## Research Roadmap
+
+- Extend authorization regression tests across additional roles and tenant boundaries.
+- Develop controlled OAuth and session-security labs.
+- Expand secure CI/CD and supply-chain security research.
+- Build defensive CVE analysis and digital forensics exercises.
+
+These are planned research directions, not claims of completed work.
 
 ## Responsible Disclosure
 
