@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+  <title id="title">ShadeX — Chetan Biranje, Cybersecurity Researcher</title>
+  <desc id="desc">Dark navy banner with a cyan and violet network illustration.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#08111f"/><stop offset="1" stop-color="#151734"/>
+    </linearGradient>
+    <linearGradient id="line" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#57e9ec"/><stop offset="1" stop-color="#a992ff"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#8497c6" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="240" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#background)" d="M0 0h960v240H0z"/>
+    <path fill="url(#grid)" d="M565 0h395v240H565z"/>
+    <path d="M565 24v192" stroke="#a8b3d4" stroke-opacity=".22"/>
+    <path d="M646 120l69-65 74 14 71 51-71 51-74 14z M646 120h214 M715 55l29 65-29 65 M789 69l-45 51 45 51" fill="none" stroke="url(#line)" stroke-width="2"/>
+    <circle cx="744" cy="120" r="15" fill="#111b32" stroke="#60eeee" stroke-width="2"/>
+    <circle cx="744" cy="120" r="5" fill="#60eeee"/>
+    <g fill="#b2a2ff"><circle cx="646" cy="120" r="5"/><circle cx="860" cy="120" r="5"/><circle cx="715" cy="55" r="5"/><circle cx="715" cy="185" r="5"/><circle cx="789" cy="69" r="5"/><circle cx="789" cy="171" r="5"/></g>
+    <path d="M56 55h43" stroke="#60eeee" stroke-width="3"/>
+    <text x="56" y="119" fill="#f3f7ff" font-family="system-ui, sans-serif" font-size="64" font-weight="800" letter-spacing="-2">ShadeX</text>
+    <text x="58" y="158" fill="#cbd6ef" font-family="system-ui, sans-serif" font-size="24" font-weight="600">Cybersecurity Researcher</text>
+    <text x="58" y="198" fill="#9be8ed" font-family="system-ui, sans-serif" font-size="19">Web &amp; API Security · AppSec · DevSecOps</text>
+  </g>
+</svg>
