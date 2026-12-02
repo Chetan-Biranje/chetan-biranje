@@ -5,9 +5,13 @@
 **ShadeX · Chetan Biranje · Cybersecurity Researcher**
 ## `❯ connect --social`
 
+![ CONNECT --SOCIAL ](assets/demo-3d-connect.svg)
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-080F1D?style=for-the-badge&logo=firefox&logoColor=39D9FF)](https://chetanbiranje.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1793D1?style=for-the-badge)](https://www.linkedin.com/in/chetanbiranje) [![Medium](https://img.shields.io/badge/Medium-080F1D?style=for-the-badge&logo=medium&logoColor=39D9FF)](https://chetanbiranje.medium.com/) [![HackerOne](https://img.shields.io/badge/HackerOne-080F1D?style=for-the-badge&logo=hackerone&logoColor=39D9FF)](https://hackerone.com/chetanbiranje) [![X](https://img.shields.io/badge/X-080F1D?style=for-the-badge&logo=x&logoColor=39D9FF)](https://x.com/Chetan_Biranje)
 
 ## `❯ whoami`
+
+![ WHOAMI ](assets/demo-3d-whoami.svg)
 
 - Cybersecurity researcher focused on Web & API security.
 - Application security, access control and vulnerability research.
@@ -16,9 +20,13 @@
 
 ## `❯ ls toolkit/`
 
+![ LS TOOLKIT/ ](assets/demo-3d-toolkit.svg)
+
 ![Linux](https://img.shields.io/badge/Arch_Linux-080F1D?style=flat-square&logo=archlinux&logoColor=39D9FF) ![Python](https://img.shields.io/badge/Python-080F1D?style=flat-square&logo=python&logoColor=39D9FF) ![Burp](https://img.shields.io/badge/Burp_Suite-080F1D?style=flat-square&logo=burpsuite&logoColor=39D9FF) ![Docker](https://img.shields.io/badge/Docker-080F1D?style=flat-square&logo=docker&logoColor=39D9FF) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-080F1D?style=flat-square&logo=githubactions&logoColor=39D9FF)
 
 ## `❯ git stats`
+
+![ GIT STATS ](assets/demo-3d-stats.svg)
 
 <p align="center">
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Chetan-Biranje&amp;show_icons=true&amp;bg_color=080F1D&amp;title_color=39D9FF&amp;text_color=C6D9EB&amp;icon_color=39D9FF&amp;border_color=25445C" alt="GitHub statistics">
@@ -113,6 +121,8 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 </details>
 
 ## `❯ achievements`
+
+![ ACHIEVEMENTS ](assets/demo-3d-achievements.svg)
 
 
 
