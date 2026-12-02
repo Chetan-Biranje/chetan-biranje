@@ -2,7 +2,7 @@
   <img src="assets/shadex-command-center.svg" alt="ShadeX at a neon-blue cybersecurity command center" width="960">
 </p>
 
-**ShadeX · Chetan Biranje · Cybersecurity Researcher**
+<p align="center"><img src="assets/demo-identity-3d.svg" width="960" alt="ShadeX · Chetan Biranje · Cybersecurity Researcher"></p>
 ## Connect with me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-080F1D?style=for-the-badge&logo=firefox&logoColor=39D9FF)](https://chetanbiranje.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1793D1?style=for-the-badge)](https://www.linkedin.com/in/chetanbiranje) [![Medium](https://img.shields.io/badge/Medium-080F1D?style=for-the-badge&logo=medium&logoColor=39D9FF)](https://chetanbiranje.medium.com/) [![HackerOne](https://img.shields.io/badge/HackerOne-080F1D?style=for-the-badge&logo=hackerone&logoColor=39D9FF)](https://hackerone.com/chetanbiranje) [![X](https://img.shields.io/badge/X-080F1D?style=for-the-badge&logo=x&logoColor=39D9FF)](https://x.com/Chetan_Biranje)
@@ -42,8 +42,7 @@
 
 [Pull Shark ×2 · Pair Extraordinaire · YOLO · Quickdraw](https://github.com/Chetan-Biranje?tab=achievements)
 
-<details>
-<summary>Research portfolio and case studies</summary>
+## Research Portfolio
 
 **Research focus** · Web & API Security · AppSec · DevSecOps
 
@@ -53,7 +52,7 @@ I study how applications enforce access control across accounts and organization
 
 ---
 
-## `❯ run authorization-tests`
+## Featured Case Study
 
 ### Who can change a project in a multi-tenant API?
 
@@ -83,7 +82,7 @@ The demo tests **12 role and action combinations** across two fictional organiza
 
 </details>
 
-## `❯ cat research.md`
+## Research Areas
 
 | Area | Questions I work on |
 | --- | --- |
@@ -95,12 +94,12 @@ The demo tests **12 role and action combinations** across two fictional organiza
 
 I do bug bounty research on HackerOne and Bugcrowd and am learning digital forensics and incident response.
 
-## `❯ ls research/`
+## Research Publications
 
 - [My first bug bounty report was a duplicate. Here is what I changed.](https://chetanbiranje.medium.com/my-first-bug-bounty-report-was-a-duplicate-here-is-what-i-changed-0ca0e3d234ed)
 - [Bug bounty report template](research/bug-bounty-report-template.md)
 
-## `❯ ls repositories/`
+## Research Repositories
 
 [Open the SHADEX Research Portfolio](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio)
 
@@ -129,11 +128,11 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 </details>
 
 
-## `❯ cat disclosure-policy.md`
+## Responsible Disclosure
 
 > I follow each program’s disclosure rules and keep unpublished report details private. The case study uses fictional organizations and synthetic data.
 
 
-</details>
+
 
 <p align="center"><img src="assets/demo-metal-footer.svg" width="960" alt="ShadeX metallic blue footer"></p>
