@@ -1,18 +1,7 @@
-```text
-╭─ shadex@Researcher ~
-╰─❯ whoami
+<p align="center">
+  <img src="assets/shadex-command-center.svg" alt="ShadeX at a neon-blue cybersecurity command center" width="960">
+</p>
 
-    S H A D E X
-    Cybersecurity Researcher
-    Web & API Security | AppSec | DevSecOps
-
-╭─ shadex@Researcher ~
-╰─❯ neofetch
-    OS       : Arch Linux
-    Host     : Dell Latitude 3480
-    Focus    : Vulnerability Research
-    Workspace: Code-Raksha
-```
 **ShadeX · Chetan Biranje · Cybersecurity Researcher**
 [Portfolio](https://chetanbiranje.vercel.app/) ·
   [Medium](https://chetanbiranje.medium.com/) ·
@@ -106,6 +95,13 @@ I do bug bounty research on HackerOne and Bugcrowd and am learning digital foren
 ## `❯ achievements`
 
 
+
+<p align="center">
+  <a href="https://github.com/Chetan-Biranje?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="60" height="60" alt="Pull Shark ×2"></a>
+  <a href="https://github.com/Chetan-Biranje?achievement=pair-extraordinaire&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="60" height="60" alt="Pair Extraordinaire"></a>
+  <a href="https://github.com/Chetan-Biranje?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="60" height="60" alt="YOLO"></a>
+  <a href="https://github.com/Chetan-Biranje?achievement=quickdraw&amp;tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="60" height="60" alt="Quickdraw"></a>
+</p>
 
 [Pull Shark ×2 · Pair Extraordinaire · YOLO · Quickdraw](https://github.com/Chetan-Biranje?tab=achievements)
 
