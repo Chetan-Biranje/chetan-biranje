@@ -1,0 +1,26 @@
+name: Research API authorization
+
+on:
+  push:
+    branches: [main, research/api-authorization-review]
+    paths:
+      - 'research/api-authorization-demo/**'
+      - '.github/workflows/research-api-authorization.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'research/api-authorization-demo/**'
+      - '.github/workflows/research-api-authorization.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -W error -m unittest discover -s research/api-authorization-demo -v
