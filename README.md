@@ -3,6 +3,7 @@
 </p>
 
 <p align="center"><img src="assets/demo-identity-3d.svg" width="960" alt="ShadeX · Chetan Biranje · Cybersecurity Researcher"></p>
+
 ## Connect with me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-080F1D?style=for-the-badge&logo=firefox&logoColor=39D9FF)](https://chetanbiranje.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1793D1?style=for-the-badge)](https://www.linkedin.com/in/chetanbiranje) [![Medium](https://img.shields.io/badge/Medium-080F1D?style=for-the-badge&logo=medium&logoColor=39D9FF)](https://chetanbiranje.medium.com/) [![HackerOne](https://img.shields.io/badge/HackerOne-080F1D?style=for-the-badge&logo=hackerone&logoColor=39D9FF)](https://hackerone.com/chetanbiranje) [![X](https://img.shields.io/badge/X-080F1D?style=for-the-badge&logo=x&logoColor=39D9FF)](https://x.com/Chetan_Biranje)
@@ -22,13 +23,15 @@
 
 ## Stats
 
+<sub>Local snapshot cards and live streak. Full activity: <a href="https://github.com/Chetan-Biranje">GitHub profile</a>.</sub>
+
 <p align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Chetan-Biranje&amp;show_icons=true&amp;bg_color=080F1D&amp;title_color=39D9FF&amp;text_color=C6D9EB&amp;icon_color=39D9FF&amp;border_color=25445C" alt="GitHub statistics">
+<img width="48%" src="assets/demo-stats-local.svg" alt="GitHub statistics">
 <img width="48%" src="https://streak-stats.demolab.com?user=Chetan-Biranje&amp;background=080F1D&amp;ring=39D9FF&amp;fire=39D9FF&amp;currStreakLabel=39D9FF&amp;sideLabels=C6D9EB&amp;dates=829AB7&amp;currStreakNum=C6D9EB&amp;sideNums=C6D9EB&amp;border=25445C" alt="Contribution streak">
 </p>
 <p align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chetan-Biranje&amp;layout=compact&amp;bg_color=080F1D&amp;title_color=39D9FF&amp;text_color=C6D9EB&amp;border_color=25445C" alt="Most used languages">
-<img width="48%" src="https://github-readme-activity-graph.vercel.app/graph?username=Chetan-Biranje&amp;bg_color=080F1D&amp;color=39D9FF&amp;line=1793D1&amp;point=C6D9EB&amp;hide_border=true" alt="Contribution activity graph">
+<img width="48%" src="assets/demo-language-local.svg" alt="Profile repository language snapshot">
+<img width="48%" src="assets/demo-activity-local.svg" alt="Contribution snapshot">
 </p>
 
 ## Achievements
