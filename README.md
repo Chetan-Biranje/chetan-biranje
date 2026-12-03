@@ -1,15 +1,6 @@
-<table>
-  <tr>
-    <td width="76%" valign="middle">
-      <a href="https://chetanbiranje.vercel.app/">
-        <img src="assets/shadex-v3/hero.svg" width="100%" alt="ShadeX — Chetan Biranje, Cybersecurity Researcher. Web and API Security, AppSec, DevSecOps and DFIR.">
-      </a>
-    </td>
-    <td width="24%" align="center" valign="middle">
-      <img src="https://avatars.githubusercontent.com/u/270636087?v=4" width="180" alt="Chetan Biranje profile photo">
-    </td>
-  </tr>
-</table>
+<a href="https://chetanbiranje.vercel.app/">
+  <img src="assets/shadex-v3/hero.svg" width="100%" alt="ShadeX — Chetan Biranje, Cybersecurity Researcher. Web and API Security, AppSec, DevSecOps and DFIR.">
+</a>
 
 <p align="center">
   <a href="https://chetanbiranje.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-chetanbiranje.vercel.app-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=vercel" alt="Portfolio website"></a>
