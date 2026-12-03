@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-labelledby="rec-title rec-desc">
 <title id="rec-title">ShadeX GitHub achievements</title>
-<desc id="rec-desc">GitHub profile achievements: Pull Shark times two, Pair Extraordinaire, YOLO and Quickdraw. No external awards or certifications are claimed here.</desc>
+<desc id="rec-desc">GitHub profile achievements: Pull Shark times three, Pair Extraordinaire, YOLO and Quickdraw. No external awards or certifications are claimed here.</desc>
 <defs>
  <linearGradient id="rec-bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></linearGradient>
  <radialGradient id="rec-glow"><stop stop-color="#701A3D" stop-opacity=".65"/><stop offset="1" stop-color="#451126" stop-opacity="0"/></radialGradient>
@@ -23,7 +23,7 @@
  <rect class="tile" x="52" y="125" width="260" height="210" rx="14"/>
  <circle cx="182" cy="205" r="54" fill="#451126" stroke="url(#rec-metal)" stroke-width="3"/>
  <circle cx="182" cy="205" r="43" fill="none" stroke="#C77B9B" stroke-dasharray="3 7"/>
- <text class="serif" x="182" y="217" text-anchor="middle" font-size="39" fill="#F8F0F3">×2</text>
+ <text class="serif" x="182" y="217" text-anchor="middle" font-size="39" fill="#F8F0F3">×3</text>
  <text class="mono" x="182" y="294" text-anchor="middle" font-size="16" letter-spacing="1.5" fill="#E5B5C7">PULL SHARK</text>
  <text class="mono" x="182" y="317" text-anchor="middle" font-size="10" fill="#B6A3AC">GITHUB ACHIEVEMENT</text>
 </g>
