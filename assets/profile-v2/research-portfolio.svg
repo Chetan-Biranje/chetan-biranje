@@ -6,7 +6,7 @@
 <rect x="20" y="40" width="5" height="78" rx="2" fill="#39D9FF"/>
 <text x="42" y="68" font-family="monospace" font-size="23" font-weight="700" letter-spacing="1" fill="#DDF8FF">SHADEX RESEARCH PORTFOLIO</text>
 <text x="42" y="98" font-family="monospace" font-size="13" fill="#A9C8DC">Curated defensive research summaries and labs</text>
-<rect x="42" y="128" width="auto" height="23" rx="5" fill="#0B1B2B" stroke="#39D9FF" opacity=".95"/>
+<rect x="42" y="128" width="280" height="23" rx="5" fill="#0B1B2B" stroke="#39D9FF" opacity=".95"/>
 <text x="54" y="144" font-family="monospace" font-size="10" letter-spacing="1.1" fill="#39D9FF">PUBLIC RESEARCH INDEX</text>
 <path d="M405 120L435 90M418 120L435 103M405 90H435V120" fill="none" stroke="#39D9FF" opacity=".5"/>
 </svg>
