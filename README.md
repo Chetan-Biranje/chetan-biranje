@@ -60,7 +60,7 @@
   <img src="https://github-readme-stats.vercel.app/api?username=Chetan-Biranje&show_icons=true&hide_rank=true&hide_border=true&border_radius=16&bg_color=190B12&title_color=E5B5C7&text_color=B6A3AC&icon_color=C77B9B&custom_title=GitHub%20at%20a%20glance" width="430" alt="GitHub statistics for Chetan-Biranje">
 </p>
 
-<img src="assets/shadex-v3/title-credentials.svg" width="100%" alt="06 Education — Foundations and continuous learning.">
+<img src="assets/shadex-v3/title-credentials.svg" width="100%" alt="06 Certifications — Verified learning milestones.">
 <img src="assets/shadex-v3/credentials.svg" width="100%" alt="Education: Diploma in Electronics and Telecommunication completed; Bachelor of Computer Applications in progress. Current learning: Web and API Security, AppSec, DevSecOps and DFIR.">
 
 <img src="assets/shadex-v3/title-connect.svg" width="100%" alt="07 Connect — Let's build something worth securing.">
