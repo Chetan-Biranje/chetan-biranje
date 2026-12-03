@@ -21,7 +21,8 @@
 <g class="in">
  <text class="mono" x="58" y="53" font-size="12" letter-spacing="2.5" fill="#C77B9B">CORE PRODUCT / PLATFORM FOUNDATION</text>
  <text class="serif" x="56" y="116" font-size="45" fill="#F8F0F3">Universal OS</text>
- <foreignObject x="58" y="143" width="650" height="72"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Arial,sans-serif;font-size:17px;line-height:1.45;color:#B6A3AC">A modular platform direction for personal and business workspaces. The public repository currently contains foundation documentation, not a released application.</div></foreignObject>
+ <text x="60" y="165" font-family="Arial,sans-serif" font-size="17" fill="#B6A3AC">A modular platform for personal and business workspaces.</text>
+ <text x="60" y="193" font-family="Arial,sans-serif" font-size="17" fill="#B6A3AC">Public repository contains foundation docs, not a released app.</text>
  <text class="mono" x="60" y="242" font-size="13" letter-spacing=".6" fill="#E5B5C7">FASTAPI · SQLALCHEMY · POSTGRESQL · RBAC</text>
  <rect x="58" y="270" width="650" height="43" rx="7" fill="#1C0C15" stroke="#701A3D"/>
  <circle cx="78" cy="291" r="4" fill="#E5B5C7"/>
