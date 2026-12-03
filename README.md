@@ -45,7 +45,16 @@
 <img src="assets/shadex-v3/tech-constellation.svg" width="100%" alt="ShadeX technical toolkit: Arch Linux, Python, Bash, Burp Suite, OWASP ZAP, Nmap, Nuclei, Semgrep, Docker, GitHub Actions, PostgreSQL, REST APIs, OAuth, JWT and OWASP.">
 
 <img src="assets/shadex-v3/title-commits.svg" width="100%" alt="05 Commit log — A year of building.">
-<img src="assets/shadex-v3/contribution-heatmap.svg" width="100%" alt="ShadeX GitHub contribution calendar with real contribution counts, active days, longest streak and busiest day. Updated daily from GitHub's public contribution calendar.">
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Chetan-Biranje&bg_color=190B12&color=B6A3AC&line=C77B9B&point=E5B5C7&area=true&hide_border=true" width="100%" alt="ShadeX GitHub contribution activity graph in the burgundy and rose profile palette.">
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chetan-Biranje/Chetan-Biranje/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Chetan-Biranje/Chetan-Biranje/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/Chetan-Biranje/Chetan-Biranje/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake generated from ShadeX's real GitHub contribution calendar.">
+  </picture>
+</p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Chetan-Biranje&show_icons=true&hide_rank=true&hide_border=true&border_radius=16&bg_color=190B12&title_color=E5B5C7&text_color=B6A3AC&icon_color=C77B9B&custom_title=GitHub%20at%20a%20glance" width="430" alt="GitHub statistics for Chetan-Biranje">
