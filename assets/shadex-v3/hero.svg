@@ -47,7 +47,6 @@
   <path d="M0 -62L48 -42V12Q48 56 0 78Q-48 56 -48 12V-42Z" fill="#190B12" stroke="#C77B9B" stroke-opacity=".7"/>
   <text class="serif" x="0" y="23" font-size="54" text-anchor="middle" font-weight="700" fill="#F8F0F3">SX</text>
   <path d="M-26 48H26" stroke="#E5B5C7" stroke-width="2"/>
-  <text class="serif" x="0" y="23" font-size="54" text-anchor="middle" font-weight="700" fill="#F8F0F3">SX</text>
   <circle r="138" fill="none" stroke="#E5B5C7" stroke-width="3"/>
   <circle class="pulse" cx="0" cy="-154" r="7" fill="#E5B5C7"/>
  </g>
