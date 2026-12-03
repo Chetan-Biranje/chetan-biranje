@@ -1,0 +1,44 @@
+name: Refresh ShadeX contribution heatmap
+
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate-contribution-heatmap.mjs"
+      - ".github/workflows/shadex-heatmap.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Validate generator syntax
+        run: node --check scripts/generate-contribution-heatmap.mjs
+
+      - name: Generate heatmap from GitHub contribution data
+        env:
+          GH_USERNAME: Chetan-Biranje
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OUTPUT_PATH: assets/shadex-v3/contribution-heatmap.svg
+        run: node scripts/generate-contribution-heatmap.mjs
+
+      - name: Commit refreshed heatmap
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: refresh ShadeX contribution heatmap"
+          file_pattern: assets/shadex-v3/contribution-heatmap.svg
