@@ -16,7 +16,7 @@ const query = [
   "  user(login: $login) {",
   "    login",
   "    followers { totalCount }",
-  "    repositories(first: 100, privacy: PUBLIC, ownerAffiliations: OWNER, isFork: false) {",
+  "    repositories(first: 100, privacy: PUBLIC, ownerAffiliations: OWNER) {",
   "      totalCount",
   "      nodes { stargazerCount }",
   "    }",
