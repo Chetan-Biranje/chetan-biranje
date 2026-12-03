@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-labelledby="hero-title hero-desc">
-<title id="hero-title">ShadeX — Chetan Biranje, Cybersecurity Researcher</title><desc id="hero-desc">A burgundy and rose-gold cyber research banner with a portrait-inspired abstract shield illustration and the ShadeX identity.</desc>
+<title id="hero-title">ShadeX — Chetan Biranje, Cybersecurity Researcher</title><desc id="hero-desc">A burgundy and rose-gold cybersecurity banner featuring Chetan Biranje's profile portrait on the right and the ShadeX research identity on the left.</desc>
 <defs>
  <radialGradient id="bg" cx="72%" cy="35%" r="80%"><stop stop-color="#2A0E1B"/><stop offset=".55" stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></radialGradient>
  <radialGradient id="glow"><stop stop-color="#701A3D" stop-opacity=".75"/><stop offset="1" stop-color="#701A3D" stop-opacity="0"/></radialGradient>
@@ -37,20 +37,20 @@
  </g>
  <g transform="translate(930 238)">
   <g class="orbit" fill="none" stroke="#C77B9B" stroke-opacity=".45">
-   <ellipse rx="178" ry="76" transform="rotate(-28)"/>
+   <ellipse rx="205" ry="88" transform="rotate(-28)"/>
    <ellipse rx="178" ry="76" transform="rotate(32)"/>
    <ellipse rx="178" ry="76" transform="rotate(90)"/>
   </g>
-  <circle r="126" fill="#190B12" stroke="#701A3D" stroke-width="3"/>
-  <circle r="112" fill="none" stroke="#C77B9B" stroke-opacity=".45" stroke-dasharray="3 9"/>
+  <circle r="155" fill="#190B12" stroke="#701A3D" stroke-width="3"/>
+  <circle r="141" fill="none" stroke="#C77B9B" stroke-opacity=".45" stroke-dasharray="3 9"/>
   <path d="M0 -86L68 -56V15Q68 74 0 104Q-68 74 -68 15V-56Z" fill="#451126" stroke="url(#metal)" stroke-width="3"/>
   <path d="M0 -62L48 -42V12Q48 56 0 78Q-48 56 -48 12V-42Z" fill="#190B12" stroke="#C77B9B" stroke-opacity=".7"/>
   <text class="serif" x="0" y="23" font-size="54" text-anchor="middle" font-weight="700" fill="#F8F0F3">SX</text>
   <path d="M-26 48H26" stroke="#E5B5C7" stroke-width="2"/>
-  <clipPath id="avatar-clip"><circle cx="0" cy="0" r="105"/></clipPath>
-  <image href="https://avatars.githubusercontent.com/u/270636087?v=4" x="-105" y="-105" width="210" height="210" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar-clip)"/>
-  <circle r="108" fill="none" stroke="#E5B5C7" stroke-width="3"/>
-  <circle class="pulse" cx="0" cy="-125" r="7" fill="#E5B5C7"/>
+  <clipPath id="avatar-clip"><circle cx="0" cy="0" r="134"/></clipPath>
+  <image href="https://avatars.githubusercontent.com/u/270636087?v=4" x="-134" y="-134" width="268" height="268" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar-clip)"/>
+  <circle r="138" fill="none" stroke="#E5B5C7" stroke-width="3"/>
+  <circle class="pulse" cx="0" cy="-154" r="7" fill="#E5B5C7"/>
  </g>
  <text class="mono" x="1118" y="448" text-anchor="end" font-size="11" letter-spacing="2" fill="#C77B9B">SHADEX / 2026</text>
 </g>
