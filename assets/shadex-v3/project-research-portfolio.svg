@@ -21,7 +21,8 @@
 <g class="in">
  <text class="mono" x="58" y="53" font-size="12" letter-spacing="2.5" fill="#C77B9B">SECURITY RESEARCH / CURATED INDEX</text>
  <text class="serif" x="56" y="116" font-size="45" fill="#F8F0F3">SHADEX Research Portfolio</text>
- <foreignObject x="58" y="143" width="650" height="72"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Arial,sans-serif;font-size:17px;line-height:1.45;color:#B6A3AC">A curated index of cybersecurity research summaries by topic, reconstructed from historical handover records. It is not an archive of original source code or independently verified findings.</div></foreignObject>
+ <text x="60" y="165" font-family="Arial,sans-serif" font-size="17" fill="#B6A3AC">Curated security summaries reconstructed from historical handover records.</text>
+ <text x="60" y="193" font-family="Arial,sans-serif" font-size="17" fill="#B6A3AC">Not an archive of original code or independently verified findings.</text>
  <text class="mono" x="60" y="242" font-size="13" letter-spacing=".6" fill="#E5B5C7">WEB SECURITY · API SECURITY · APPSEC · DEVSECOPS · DFIR</text>
  <rect x="58" y="270" width="650" height="43" rx="7" fill="#1C0C15" stroke="#701A3D"/>
  <circle cx="78" cy="291" r="4" fill="#E5B5C7"/>
