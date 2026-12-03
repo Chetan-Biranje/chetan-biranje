@@ -60,8 +60,6 @@
   <a href="https://chetanbiranje.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-chetanbiranje.vercel.app-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=vercel" alt="Portfolio website"></a>
   <a href="https://www.linkedin.com/in/chetanbiranje"><img src="https://img.shields.io/badge/LinkedIn-Chetan%20Biranje-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=linkedin" alt="LinkedIn profile"></a>
   <a href="https://chetanbiranje.medium.com/"><img src="https://img.shields.io/badge/Medium-Research%20Notes-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=medium" alt="Medium publications"></a>
-  <a href="https://hackerone.com/chetanbiranje"><img src="https://img.shields.io/badge/HackerOne-Researcher-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=hackerone" alt="HackerOne profile"></a>
-  <a href="https://x.com/Chetan_Biranje"><img src="https://img.shields.io/badge/X-Chetan%20Biranje-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=x" alt="X profile"></a>
 </p>
 
 <a href="https://chetanbiranje.vercel.app/">
