@@ -12,7 +12,7 @@
 <img src="assets/shadex-v3/about-intro.svg" width="100%" alt="About Chetan Biranje: cybersecurity researcher focused on web and API security, AppSec, DevSecOps and DFIR. Diploma completed, BCA in progress, and four years of prior sales and site-supervision experience.">
 
 <img src="assets/shadex-v3/title-recognition.svg" width="100%" alt="02 Recognition — Work, learning, milestones.">
-<img src="assets/shadex-v3/recognition.svg" width="100%" alt="GitHub achievements: Pull Shark x2, Pair Extraordinaire, YOLO and Quickdraw. Education: Diploma in Electronics and Telecommunication completed; BCA in progress.">
+<img src="assets/shadex-v3/recognition.svg" width="100%" alt="GitHub achievements: Pull Shark x3, Pair Extraordinaire, YOLO and Quickdraw. Education: Diploma in Electronics and Telecommunication completed; BCA in progress.">
 
 <p align="center"><a href="https://github.com/Chetan-Biranje?tab=achievements">View all GitHub achievements</a></p>
 
