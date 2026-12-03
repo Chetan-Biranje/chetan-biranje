@@ -1,186 +1,160 @@
 <p align="center">
-  <img src="assets/shadex-command-center.svg" alt="ShadeX at a neon-blue cybersecurity command center" width="960">
+  <img src="assets/profile-v2/hero.svg" width="100%" alt="ShadeX — Cybersecurity Researcher">
 </p>
-
-<p align="center"><img src="assets/demo-identity-3d.svg" width="960" alt="ShadeX · Chetan Biranje · Cybersecurity Researcher"></p>
-
-## `01` · Connect with me
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-080F1D?style=for-the-badge&logo=firefox&logoColor=39D9FF)](https://chetanbiranje.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-080F1D?style=for-the-badge&logoColor=39D9FF)](https://www.linkedin.com/in/chetanbiranje) [![Medium](https://img.shields.io/badge/Medium-080F1D?style=for-the-badge&logo=medium&logoColor=39D9FF)](https://chetanbiranje.medium.com/) [![HackerOne](https://img.shields.io/badge/HackerOne-080F1D?style=for-the-badge&logo=hackerone&logoColor=39D9FF)](https://hackerone.com/chetanbiranje) [![X](https://img.shields.io/badge/X-080F1D?style=for-the-badge&logo=x&logoColor=39D9FF)](https://x.com/Chetan_Biranje)
-
-## `02` · About Me
-
-<img align="right" width="145" src="assets/demo-arch-3d.svg" alt="3D-style Arch Linux logo">
-
-- Cybersecurity researcher focused on Web & API security.
-- Application security, access control and vulnerability research.
-- DevSecOps, secure coding and digital forensics learning.
-- Arch Linux research workstation.
-
-## `03` · Skills & Tools
-
-![Linux](https://img.shields.io/badge/Arch_Linux-080F1D?style=flat-square&logo=archlinux&logoColor=39D9FF) ![Python](https://img.shields.io/badge/Python-080F1D?style=flat-square&logo=python&logoColor=39D9FF) ![Burp](https://img.shields.io/badge/Burp_Suite-080F1D?style=flat-square&logo=burpsuite&logoColor=39D9FF) ![Docker](https://img.shields.io/badge/Docker-080F1D?style=flat-square&logo=docker&logoColor=39D9FF) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-080F1D?style=flat-square&logo=githubactions&logoColor=39D9FF)
-
-## `04` · Stats
-
-<sub>Local snapshot cards and live streak. Full activity: <a href="https://github.com/Chetan-Biranje">GitHub profile</a>.</sub>
 
 <p align="center">
-<img width="48%" src="assets/demo-stats-local.svg" alt="GitHub statistics">
-<img width="48%" src="https://streak-stats.demolab.com?user=Chetan-Biranje&amp;background=080F1D&amp;ring=39D9FF&amp;fire=39D9FF&amp;currStreakLabel=39D9FF&amp;sideLabels=C6D9EB&amp;dates=829AB7&amp;currStreakNum=C6D9EB&amp;sideNums=C6D9EB&amp;border=25445C" alt="Contribution streak">
+  <a href="https://chetanbiranje.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/chetanbiranje">LinkedIn</a> ·
+  <a href="https://chetanbiranje.medium.com/">Medium</a> ·
+  <a href="https://hackerone.com/chetanbiranje">HackerOne</a> ·
+  <a href="https://x.com/Chetan_Biranje">X</a>
 </p>
-<p align="center">
-<img width="48%" src="assets/demo-language-local.svg" alt="Profile repository language snapshot">
-<img width="48%" src="assets/demo-activity-local.svg" alt="Contribution snapshot">
-</p>
-
-## `05` · Achievements
 
 <p align="center">
-  <a href="https://github.com/Chetan-Biranje?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="60" height="60" alt="Pull Shark ×2"></a>
-  <a href="https://github.com/Chetan-Biranje?achievement=pair-extraordinaire&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="60" height="60" alt="Pair Extraordinaire"></a>
-  <a href="https://github.com/Chetan-Biranje?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="60" height="60" alt="YOLO"></a>
-  <a href="https://github.com/Chetan-Biranje?achievement=quickdraw&amp;tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="60" height="60" alt="Quickdraw"></a>
+  <img src="https://img.shields.io/badge/Focus-Web%20%26%20API%20Security-071827?style=for-the-badge&logo=owasp&logoColor=39D9FF" alt="Web and API Security">
+  <img src="https://img.shields.io/badge/Research-Application%20Security-071827?style=for-the-badge&logo=protonvpn&logoColor=39D9FF" alt="Application Security">
+  <img src="https://img.shields.io/badge/Practice-DevSecOps-071827?style=for-the-badge&logo=githubactions&logoColor=39D9FF" alt="DevSecOps">
 </p>
 
-[Pull Shark ×2 · Pair Extraordinaire · YOLO · Quickdraw](https://github.com/Chetan-Biranje?tab=achievements)
+<p align="center">
+  <img src="assets/profile-v2/section-about.svg" width="100%" alt="01 Profile">
+</p>
 
-<details>
-<summary><strong>Security Research Portfolio &amp; Technical Publications</strong></summary>
+## Hello, I'm ShadeX
 
-## Research Portfolio
+I'm Chetan Biranje, a cybersecurity researcher focused on how web applications and APIs enforce identity, ownership, and permissions. I work through controlled testing, reproducible labs, secure code review, and clear remediation notes.
 
-**Research focus** · Web & API Security · AppSec · DevSecOps
+- **Primary focus:** Web security, REST API security, authorization testing, and vulnerability research.
+- **Related interests:** Application security, DevSecOps, secure coding, and digital forensics and incident response (DFIR).
+- **Education:** Diploma in Electronics & Telecommunication; currently pursuing a BCA.
+- **Workstation:** Arch Linux.
+- **Research approach:** Authorized scope, synthetic test data, repeatable evidence, responsible disclosure, and regression testing.
 
-I study how applications enforce access control across accounts and organizations. My research notes connect each security rule to an implementation and the tests that verify it.
+<p align="center">
+  <img src="assets/profile-v2/section-research.svg" width="100%" alt="02 Research focus">
+</p>
 
+## Research focus
 
-
----
-
-## Featured Case Study
-
-### Who can change a project in a multi-tenant API?
-
-> [!NOTE]
-> **Verification rule:** A denied write must leave the stored project name and archive state unchanged.
-
-**Test environment** · `Python` · `SQLite` · `GitHub Actions`
-
-The demo tests **12 role and action combinations** across two fictional organizations. It checks the response status and the resulting database state.
-
-| Evidence | What it shows |
+| Area | Topics |
 | --- | --- |
-| [Research note](research/multi-tenant-api-authorization-review.md) | Permission matrix and server-side review checks |
-| [Python demo and tests](research/api-authorization-demo/) | Authorization logic and database assertions |
-| [GitHub Actions run](https://github.com/Chetan-Biranje/Chetan-Biranje/actions/runs/46970504429) | Passing CI run for the regression suite |
-| [Medium article](https://chetanbiranje.medium.com/what-should-an-api-authorization-test-assert-after-a-denied-request-f96a7b3f95bc) | Why a denied response alone gives an incomplete test |
+| **API authorization** | BOLA, BFLA, IDOR, tenant isolation, RBAC, object ownership |
+| **Web application security** | OWASP Top 10, session management, input validation, business logic |
+| **Identity and access** | OAuth 2.0, OpenID Connect, JWT validation, redirect URI controls |
+| **DevSecOps** | SAST, DAST, dependency and secret scanning, CI/CD permissions |
+| **DFIR** | Evidence handling, log analysis, incident timelines, defensive investigation |
 
-<details>
-<summary>Open the permission matrix</summary>
+<p align="center">
+  <img src="assets/profile-v2/section-projects.svg" width="100%" alt="03 Selected work">
+</p>
 
-| Caller | Read | Rename | Archive |
-| --- | --- | --- | --- |
-| Viewer | Allowed | Denied | Denied |
-| Editor | Allowed | Allowed | Denied |
-| Admin | Allowed | Allowed | Allowed |
-| User outside the organization | Denied | Denied | Denied |
+## Current product work
 
-</details>
+<p align="center">
+  <a href="https://github.com/Chetan-Biranje/Universal-OS">
+    <img src="assets/profile-v2/universal-os.svg" width="48%" alt="Universal OS — foundation documentation and architecture work; in development, not released">
+  </a>
+  <a href="https://github.com/Chetan-Biranje/Raksha-AI">
+    <img src="assets/profile-v2/raksha-ai.svg" width="48%" alt="Raksha AI — product in development; public implementation details pending">
+  </a>
+</p>
 
-## Research Areas
+- **Universal OS:** The public repository currently contains foundation documentation. It is not a released application.
+- **Raksha AI:** In development. Public implementation and release documentation will be published when ready.
 
-| Area | Questions I work on |
-| --- | --- |
-| API authorization | How should object ownership and action permissions be enforced? |
-| OAuth and OpenID Connect | Where should applications verify state, redirect destinations, and tokens? |
-| Business logic | Which rules have to hold across payment and trading workflows? |
-| DevSecOps | How can CI check security rules and keep workflow permissions scoped? |
-| Digital forensics | How can logs and other evidence support an incident timeline? |
+## Selected research
 
-I do bug bounty research on HackerOne and Bugcrowd and am learning digital forensics and incident response.
+<p align="center">
+  <a href="https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio">
+    <img src="assets/profile-v2/research-portfolio.svg" width="72%" alt="ShadeX Research Portfolio — curated defensive research summaries and labs">
+  </a>
+</p>
 
-## Research Publications
+- [API Authorization Research](https://github.com/Chetan-Biranje/API-Authorization-Research)
+- [Web Application Security Research](https://github.com/Chetan-Biranje/Web-Application-Security-Research)
+- [OAuth and OIDC Security Research](https://github.com/Chetan-Biranje/OAuth-OIDC-Security-Research)
+- [Business Logic Security Research](https://github.com/Chetan-Biranje/Business-Logic-Security-Research)
+- [OWASP Security Labs](https://github.com/Chetan-Biranje/OWASP-Security-Labs)
+- [DevSecOps Security Research](https://github.com/Chetan-Biranje/DevSecOps-Security-Research)
+- [Digital Forensics Research](https://github.com/Chetan-Biranje/Digital-Forensics-Research)
+- [Secure Coding Research](https://github.com/Chetan-Biranje/Secure-Coding-Research)
 
-- [My first bug bounty report was a duplicate. Here is what I changed.](https://chetanbiranje.medium.com/my-first-bug-bounty-report-was-a-duplicate-here-is-what-i-changed-0ca0e3d234ed)
-- [Bug bounty report template](research/bug-bounty-report-template.md)
+<sub>Research portfolio entries include curated summaries and learning material. Check each repository for its evidence, provenance, and verification limitations; they are not claims that every described finding has been independently validated.</sub>
 
-## Research Repositories
+<p align="center">
+  <img src="assets/profile-v2/section-toolkit.svg" width="100%" alt="04 Tools and technology">
+</p>
 
-[Open the SHADEX Research Portfolio](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio)
+## Tools & technology
 
-<details>
-<summary>Browse the full repository index</summary>
+<p align="center">
+  <img src="https://img.shields.io/badge/Arch%20Linux-080F1D?style=for-the-badge&logo=archlinux&logoColor=39D9FF" alt="Arch Linux">
+  <img src="https://img.shields.io/badge/Python-080F1D?style=for-the-badge&logo=python&logoColor=39D9FF" alt="Python">
+  <img src="https://img.shields.io/badge/Bash-080F1D?style=for-the-badge&logo=gnubash&logoColor=39D9FF" alt="Bash">
+  <img src="https://img.shields.io/badge/Burp%20Suite-080F1D?style=for-the-badge&logo=burpsuite&logoColor=39D9FF" alt="Burp Suite">
+  <img src="https://img.shields.io/badge/OWASP%20ZAP-080F1D?style=for-the-badge&logo=owasp&logoColor=39D9FF" alt="OWASP ZAP">
+  <img src="https://img.shields.io/badge/Nmap-080F1D?style=for-the-badge&logo=linux&logoColor=39D9FF" alt="Nmap">
+  <img src="https://img.shields.io/badge/Nuclei-080F1D?style=for-the-badge&logo=target&logoColor=39D9FF" alt="Nuclei">
+  <img src="https://img.shields.io/badge/Semgrep-080F1D?style=for-the-badge&logo=semgrep&logoColor=39D9FF" alt="Semgrep">
+  <img src="https://img.shields.io/badge/Docker-080F1D?style=for-the-badge&logo=docker&logoColor=39D9FF" alt="Docker">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-080F1D?style=for-the-badge&logo=githubactions&logoColor=39D9FF" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Git-080F1D?style=for-the-badge&logo=git&logoColor=39D9FF" alt="Git">
+</p>
 
-| Repository | Topic |
-|---|---|
-| [Bug-Bounty-Research-Notes](https://github.com/Chetan-Biranje/Bug-Bounty-Research-Notes) | Responsible vulnerability research and reporting |
-| [OAuth-OIDC-Security-Research](https://github.com/Chetan-Biranje/OAuth-OIDC-Security-Research) | OAuth and OIDC testing notes |
-| [API-Authorization-Research](https://github.com/Chetan-Biranje/API-Authorization-Research) | API authorization, BOLA and BFLA |
-| [Business-Logic-Security-Research](https://github.com/Chetan-Biranje/Business-Logic-Security-Research) | Business logic flaws |
-| [Web-Application-Security-Research](https://github.com/Chetan-Biranje/Web-Application-Security-Research) | Web application security |
-| [Application-Security-Playbooks](https://github.com/Chetan-Biranje/Application-Security-Playbooks) | AppSec checklists and playbooks |
-| [Secure-Coding-Research](https://github.com/Chetan-Biranje/Secure-Coding-Research) | Secure coding notes |
-| [Threat-Modeling-Research](https://github.com/Chetan-Biranje/Threat-Modeling-Research) | Threat modeling |
-| [DevSecOps-Security-Research](https://github.com/Chetan-Biranje/DevSecOps-Security-Research) | DevSecOps and supply chain |
-| [OWASP-Security-Labs](https://github.com/Chetan-Biranje/OWASP-Security-Labs) | OWASP-based labs |
-| [Security-Recon-Research](https://github.com/Chetan-Biranje/Security-Recon-Research) | Reconnaissance methods |
-| [Linux-Security-Research](https://github.com/Chetan-Biranje/Linux-Security-Research) | Linux and container hardening |
-| [Digital-Forensics-Research](https://github.com/Chetan-Biranje/Digital-Forensics-Research) | Digital forensics |
-| [CVE-Analysis-Notes](https://github.com/Chetan-Biranje/CVE-Analysis-Notes) | Defensive write-ups of public CVEs |
-| [Bug-Bounty-Report-Templates](https://github.com/Chetan-Biranje/Bug-Bounty-Report-Templates) | Report template and evidence checklists |
-| [Python-Security-Utilities](https://github.com/Chetan-Biranje/Python-Security-Utilities) | Small Python security tools |
+<p align="center">
+  <img src="assets/profile-v2/section-stats.svg" width="100%" alt="05 GitHub activity">
+</p>
 
-</details>
+## GitHub at a glance
 
+<p align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Chetan-Biranje&show_icons=true&hide_border=true&include_all_commits=true&bg_color=080F1D&title_color=39D9FF&text_color=C6D9EB&icon_color=39D9FF" alt="GitHub statistics for Chetan-Biranje">
+  <img height="175" src="https://streak-stats.demolab.com?user=Chetan-Biranje&hide_border=true&background=080F1D&ring=39D9FF&fire=39D9FF&currStreakLabel=39D9FF&sideLabels=C6D9EB&dates=829AB7&currStreakNum=C6D9EB&sideNums=C6D9EB" alt="GitHub contribution streak">
+</p>
 
-## Research Methodology
+<p align="center">
+  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chetan-Biranje&layout=compact&hide_border=true&bg_color=080F1D&title_color=39D9FF&text_color=C6D9EB" alt="Most used languages in public repositories">
+</p>
 
-The following workflow describes the intended approach for authorized security assessments and reproducible research.
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Chetan-Biranje&bg_color=080F1D&color=C6D9EB&line=39D9FF&point=39D9FF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph">
+</p>
 
-1. Establish scope, authorization and test boundaries.
-2. Map application architecture, trust boundaries and user roles.
-3. Identify security assumptions and formulate test cases.
-4. Validate findings in controlled environments with synthetic data.
-5. Document evidence, impact, root cause and remediation.
-6. Retest fixes and maintain regression tests.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Chetan-Biranje/Chetan-Biranje/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake generated daily by GitHub Actions">
+</p>
 
-## Technical Research Focus
+<p align="center">
+  <img src="assets/profile-v2/section-achievements.svg" width="100%" alt="06 Achievements">
+</p>
 
-| Domain | Research topics |
-| --- | --- |
-| Web & API security | OWASP Top 10, BOLA, BFLA, IDOR, session management |
-| Identity & access | OAuth 2.0, OpenID Connect, JWT validation, RBAC |
-| Application security | Threat modeling, secure code review, business logic |
-| DevSecOps | SAST, DAST, dependency scanning, CI/CD permissions |
-| Digital forensics | Evidence handling, log analysis and incident timelines |
-| Vulnerability research | Public CVE analysis, reproducibility and remediation |
+## GitHub achievements
 
-## Research Resources
+<p align="center">
+  <a href="https://github.com/Chetan-Biranje?achievement=pull-shark&tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="64" height="64" alt="Pull Shark x2"></a>
+  <a href="https://github.com/Chetan-Biranje?achievement=pair-extraordinaire&tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="64" height="64" alt="Pair Extraordinaire"></a>
+  <a href="https://github.com/Chetan-Biranje?achievement=yolo&tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-579438a20e01.png" width="64" height="64" alt="YOLO"></a>
+  <a href="https://github.com/Chetan-Biranje?achievement=quickdraw&tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="64" height="64" alt="Quickdraw"></a>
+</p>
 
-- [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
-- [OWASP API Security](https://owasp.org/www-project-api-security/)
-- [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/)
-- [MITRE CWE](https://cwe.mitre.org/)
-- [NIST National Vulnerability Database](https://nvd.nist.gov/)
+<p align="center">
+  <a href="https://github.com/Chetan-Biranje?tab=achievements">View all GitHub achievements</a>
+</p>
 
-## Research Documentation Standard
+<p align="center">
+  <img src="assets/profile-v2/section-connect.svg" width="100%" alt="07 Connect">
+</p>
 
-Research reports should include scope, environment, reproduction conditions, observed and expected behavior, evidence, impact, remediation and verification status. Confidential program information and credentials must not appear in public artifacts.
+## Connect
 
-## Research Roadmap
+<p align="center">
+  <a href="https://chetanbiranje.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/chetanbiranje">LinkedIn</a> ·
+  <a href="https://chetanbiranje.medium.com/">Medium</a> ·
+  <a href="https://hackerone.com/chetanbiranje">HackerOne</a> ·
+  <a href="https://x.com/Chetan_Biranje">X</a>
+</p>
 
-- Extend authorization regression tests across additional roles and tenant boundaries.
-- Develop controlled OAuth and session-security labs.
-- Expand secure CI/CD and supply-chain security research.
-- Build defensive CVE analysis and digital forensics exercises.
-
-These are planned research directions, not claims of completed work.
-
-## Responsible Disclosure
-
-> I follow each program’s disclosure rules and keep unpublished report details private. The case study uses fictional organizations and synthetic data.
-
-</details>
-
-<p align="center"><img src="assets/demo-metal-footer.svg" width="960" alt="ShadeX metallic blue footer"></p>
+<p align="center">
+  <img src="assets/profile-v2/footer.svg" width="100%" alt="ShadeX — Research, build, verify">
+</p>
