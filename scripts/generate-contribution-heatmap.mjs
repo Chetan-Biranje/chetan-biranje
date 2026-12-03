@@ -95,9 +95,9 @@ const busiestLabel = busiest
   ? new Date(busiest.date + "T00:00:00Z").toLocaleDateString("en", { day: "2-digit", month: "short", timeZone: "UTC" })
   : "—";
 const updated = new Date().toISOString().slice(0, 10);
-const svg = \`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-labelledby="hm-title hm-desc">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-labelledby="hm-title hm-desc">
 <title id="hm-title">ShadeX GitHub contribution activity</title>
-<desc id="hm-desc">\${total} contributions in the last 365 days, \${activeDays} active days, longest streak \${longest} days. Updated \${updated}.</desc>
+<desc id="hm-desc">${total} contributions in the last 365 days, ${activeDays} active days, longest streak ${longest} days. Updated ${updated}.</desc>
 <defs>
  <linearGradient id="hm-bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></linearGradient>
  <radialGradient id="hm-light"><stop stop-color="#701A3D" stop-opacity=".5"/><stop offset="1" stop-color="#451126" stop-opacity="0"/></radialGradient>
@@ -115,14 +115,14 @@ const svg = \`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" wid
 <g class="fade">
  <text class="mono" x="54" y="52" font-size="11" letter-spacing="2.5" fill="#C77B9B">COMMIT LOG · REAL GITHUB ACTIVITY</text>
  <text class="serif" x="52" y="100" font-size="29" fill="#F8F0F3">A year of building, <tspan font-style="italic" fill="#E5B5C7">one square</tspan> at a time.</text>
- <g transform="translate(660 35)"><text class="mono" font-size="10" letter-spacing="1.6" fill="#C77B9B">CONTRIBUTIONS</text><text class="serif" y="43" font-size="35" fill="#F8F0F3">\${total.toLocaleString("en")}</text><text class="mono" y="61" font-size="10" fill="#B6A3AC">last 365 days</text></g>
- <g transform="translate(805 35)"><text class="mono" font-size="10" letter-spacing="1.6" fill="#C77B9B">ACTIVE DAYS</text><text class="serif" y="43" font-size="35" fill="#F8F0F3">\${activeDays}</text><text class="mono" y="61" font-size="10" fill="#B6A3AC">of 365 days</text></g>
- <g transform="translate(940 35)"><text class="mono" font-size="10" letter-spacing="1.6" fill="#C77B9B">LONGEST STREAK</text><text class="serif" y="43" font-size="35" fill="#F8F0F3">\${longest}</text><text class="mono" y="61" font-size="10" fill="#B6A3AC">consecutive days</text></g>
- <g transform="translate(1080 35)"><text class="mono" font-size="10" letter-spacing="1.6" fill="#C77B9B">BUSIEST</text><text class="serif" y="43" font-size="26" fill="#F8F0F3">\${busiest?.contributionCount ?? 0}</text><text class="mono" y="61" font-size="10" fill="#B6A3AC">\${busiestLabel}</text></g>
+ <g transform="translate(660 35)"><text class="mono" font-size="10" letter-spacing="1.6" fill="#C77B9B">CONTRIBUTIONS</text><text class="serif" y="43" font-size="35" fill="#F8F0F3">${total.toLocaleString("en")}</text><text class="mono" y="61" font-size="10" fill="#B6A3AC">last 365 days</text></g>
+ <g transform="translate(805 35)"><text class="mono" font-size="10" letter-spacing="1.6" fill="#C77B9B">ACTIVE DAYS</text><text class="serif" y="43" font-size="35" fill="#F8F0F3">${activeDays}</text><text class="mono" y="61" font-size="10" fill="#B6A3AC">of 365 days</text></g>
+ <g transform="translate(940 35)"><text class="mono" font-size="10" letter-spacing="1.6" fill="#C77B9B">LONGEST STREAK</text><text class="serif" y="43" font-size="35" fill="#F8F0F3">${longest}</text><text class="mono" y="61" font-size="10" fill="#B6A3AC">consecutive days</text></g>
+ <g transform="translate(1080 35)"><text class="mono" font-size="10" letter-spacing="1.6" fill="#C77B9B">BUSIEST</text><text class="serif" y="43" font-size="26" fill="#F8F0F3">${busiest?.contributionCount ?? 0}</text><text class="mono" y="61" font-size="10" fill="#B6A3AC">${busiestLabel}</text></g>
 </g>
 <g class="mono" font-size="10" fill="#B6A3AC" text-anchor="end"><text x="105" y="222">Mon</text><text x="105" y="260">Wed</text><text x="105" y="298">Fri</text></g>
-\${monthLabels}
-\${cells}
+${monthLabels}
+${cells}
 <g class="mono" font-size="10" fill="#B6A3AC"><text x="122" y="350">Less</text><rect x="158" y="338" width="14" height="14" rx="3" fill="#1C0C15"/><rect x="178" y="338" width="14" height="14" rx="3" fill="#451126"/><rect x="198" y="338" width="14" height="14" rx="3" fill="#701A3D"/><rect x="218" y="338" width="14" height="14" rx="3" fill="#A12556"/><rect x="238" y="338" width="14" height="14" rx="3" fill="#E5B5C7"/><text x="262" y="350">More</text></g>
 <g class="motion" transform="translate(122 370)">
  <path d="M0 0H950" stroke="#701A3D" stroke-opacity=".45"/>
@@ -133,8 +133,8 @@ const svg = \`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" wid
   <animateTransform attributeName="transform" type="translate" values="0 0;950 0;0 0" dur="18s" repeatCount="indefinite"/>
  </g>
 </g>
-<text class="mono" x="1145" y="393" text-anchor="end" font-size="10" fill="#B6A3AC">SOURCE: GITHUB CONTRIBUTION CALENDAR · UPDATED \${updated}</text>
-</svg>\`;
+<text class="mono" x="1145" y="393" text-anchor="end" font-size="10" fill="#B6A3AC">SOURCE: GITHUB CONTRIBUTION CALENDAR · UPDATED ${updated}</text>
+</svg>`;
 const destination = path.resolve(output);
 fs.mkdirSync(path.dirname(destination), { recursive: true });
 fs.writeFileSync(destination, svg, "utf8");
