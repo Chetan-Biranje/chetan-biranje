@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-label="ShadeX contribution heatmap will populate after the first GitHub Actions refresh.">
+<rect width="1200" height="410" rx="20" fill="#190B12" stroke="#451126"/>
+<text x="56" y="70" font-family="ui-monospace,monospace" font-size="12" letter-spacing="3" fill="#C77B9B">COMMIT LOG · REAL GITHUB ACTIVITY</text>
+<text x="56" y="140" font-family="Georgia,serif" font-size="34" fill="#F8F0F3">Contribution calendar refresh pending</text>
+<text x="56" y="190" font-family="ui-monospace,monospace" font-size="15" fill="#B6A3AC">The first automated refresh will replace this placeholder with verified public contribution data.</text>
+</svg>
