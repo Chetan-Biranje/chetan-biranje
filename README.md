@@ -22,9 +22,9 @@
 
 <img src="assets/shadex-v3/project-raksha-ai.svg" width="100%" alt="Raksha AI — Code Raksha's second core product. Repository is currently empty; implementation and release are not yet verifiable.">
 
-<a href="https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio"><img src="assets/shadex-v3/project-research-portfolio.svg" width="100%" alt="SHADEX Research Portfolio — curated defensive security research summaries, reproducible labs and learning resources."></a>
+<a href="https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio"><img src="assets/shadex-v3/project-research-portfolio.svg" width="100%" alt="SHADEX Research Portfolio — curated security summaries reconstructed from historical handover records; not original source code or independently verified findings."></a>
 
-<a href="https://github.com/Chetan-Biranje/API-Authorization-Research"><img src="assets/shadex-v3/project-api-authorization.svg" width="100%" alt="API Authorization Research — controlled research into BOLA, BFLA, IDOR, RBAC and tenant isolation."></a>
+<a href="https://github.com/Chetan-Biranje/API-Authorization-Research"><img src="assets/shadex-v3/project-api-authorization.svg" width="100%" alt="API Authorization Research — retrospective BOLA/BFLA and role-matrix notes with synthetic labs; original implementation and CI results are not independently re-verified."></a>
 
 <p align="center">
   <a href="https://github.com/Chetan-Biranje/Universal-OS"><img src="https://img.shields.io/badge/Repository-Universal--OS-451126?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="Universal OS public foundation repository"></a>
