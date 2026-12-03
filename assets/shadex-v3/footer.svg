@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="ShadeX — Research, build, verify.">
+<defs><linearGradient id="ft-line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#701A3D" stop-opacity="0"/><stop offset=".5" stop-color="#E5B5C7"/><stop offset="1" stop-color="#701A3D" stop-opacity="0"/></linearGradient><linearGradient id="ft-text"><stop stop-color="#F8F0F3"/><stop offset=".5" stop-color="#E5B5C7"/><stop offset="1" stop-color="#C77B9B"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="98" rx="16" fill="#190B12" stroke="#451126"/><path d="M40 26H1160M40 73H1160" stroke="url(#ft-line)" stroke-width="2"/>
+<text x="600" y="60" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="27" fill="url(#ft-text)">ShadeX — Research. Build. Verify.</text>
+</svg>
