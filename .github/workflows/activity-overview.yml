@@ -1,0 +1,44 @@
+name: Refresh ShadeX activity overview
+
+on:
+  schedule:
+    - cron: "35 5 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate-activity-overview.mjs"
+      - ".github/workflows/activity-overview.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Validate generator syntax
+        run: node --check scripts/generate-activity-overview.mjs
+
+      - name: Generate live contribution and repository statistics
+        env:
+          GH_USERNAME: Chetan-Biranje
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OUTPUT_PATH: assets/shadex-v3/activity-overview.svg
+        run: node scripts/generate-activity-overview.mjs
+
+      - name: Commit refreshed activity overview
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: refresh ShadeX activity overview"
+          file_pattern: assets/shadex-v3/activity-overview.svg
