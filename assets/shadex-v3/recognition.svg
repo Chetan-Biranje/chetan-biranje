@@ -1,32 +1,56 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-labelledby="rec-title rec-desc">
-<title id="rec-title">Recognition and milestones</title><desc id="rec-desc">GitHub achievements: Pull Shark times two, Pair Extraordinaire, YOLO, Quickdraw. Education: Diploma completed, BCA in progress.</desc>
-<defs><linearGradient id="rbg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></linearGradient><radialGradient id="rg"><stop stop-color="#701A3D" stop-opacity=".7"/><stop offset="1" stop-color="#451126" stop-opacity="0"/></radialGradient><linearGradient id="medal"><stop stop-color="#F8F0F3"/><stop offset=".5" stop-color="#C77B9B"/><stop offset="1" stop-color="#701A3D"/></linearGradient></defs>
-<style>.serif{font-family:Georgia,'Times New Roman',serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.card{animation:lift 1s cubic-bezier(.16,1,.3,1) both}.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}.d4{animation-delay:.6s}@keyframes lift{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){.card{animation:none}}</style>
-<rect width="1200" height="430" rx="20" fill="url(#rbg)" stroke="#451126"/><ellipse cx="960" cy="0" rx="430" ry="260" fill="url(#rg)"/>
-<text class="mono" x="54" y="54" font-size="12" letter-spacing="3" fill="#C77B9B">GITHUB ACHIEVEMENTS / VERIFIED PROFILE BADGES</text>
-<g class="card d1">
- <rect x="50" y="90" width="250" height="170" rx="14" fill="#1B0A13" stroke="#701A3D"/>
- <circle cx="175" cy="155" r="40" fill="#451126" stroke="url(#medal)" stroke-width="3"/><text class="serif" x="175" y="169" text-anchor="middle" font-size="39" fill="#F8F0F3">×2</text>
- <text class="mono" x="175" y="222" text-anchor="middle" font-size="15" fill="#E5B5C7">PULL SHARK</text>
+<title id="rec-title">ShadeX GitHub achievements</title>
+<desc id="rec-desc">GitHub profile achievements: Pull Shark times two, Pair Extraordinaire, YOLO and Quickdraw. No external awards or certifications are claimed here.</desc>
+<defs>
+ <linearGradient id="rec-bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></linearGradient>
+ <radialGradient id="rec-glow"><stop stop-color="#701A3D" stop-opacity=".65"/><stop offset="1" stop-color="#451126" stop-opacity="0"/></radialGradient>
+ <linearGradient id="rec-metal"><stop stop-color="#F8F0F3"/><stop offset=".48" stop-color="#C77B9B"/><stop offset="1" stop-color="#701A3D"/></linearGradient>
+</defs>
+<style>
+ .serif{font-family:Georgia,"Iowan Old Style","Palatino Linotype","Times New Roman",serif}
+ .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+ .tile{fill:#1B0A13;stroke:#701A3D;stroke-width:1.5}
+ .in{animation:rise 1s cubic-bezier(.16,1,.3,1) both}
+ .d1{animation-delay:.12s}.d2{animation-delay:.24s}.d3{animation-delay:.36s}.d4{animation-delay:.48s}
+ @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+ @media(prefers-reduced-motion:reduce){.in{animation:none}}
+</style>
+<rect width="1200" height="430" rx="18" fill="url(#rec-bg)" stroke="#451126"/>
+<ellipse cx="980" cy="0" rx="430" ry="260" fill="url(#rec-glow)"/>
+<text class="mono" x="52" y="48" font-size="12" letter-spacing="3" fill="#C77B9B">GITHUB PROFILE / ACHIEVEMENTS</text>
+<text class="serif" x="52" y="91" font-size="29" fill="#F8F0F3">Small markers of consistent participation.</text>
+<g class="in d1">
+ <rect class="tile" x="52" y="125" width="260" height="210" rx="14"/>
+ <circle cx="182" cy="205" r="54" fill="#451126" stroke="url(#rec-metal)" stroke-width="3"/>
+ <circle cx="182" cy="205" r="43" fill="none" stroke="#C77B9B" stroke-dasharray="3 7"/>
+ <text class="serif" x="182" y="217" text-anchor="middle" font-size="39" fill="#F8F0F3">×2</text>
+ <text class="mono" x="182" y="294" text-anchor="middle" font-size="16" letter-spacing="1.5" fill="#E5B5C7">PULL SHARK</text>
+ <text class="mono" x="182" y="317" text-anchor="middle" font-size="10" fill="#B6A3AC">GITHUB ACHIEVEMENT</text>
 </g>
-<g class="card d2">
- <rect x="330" y="90" width="250" height="170" rx="14" fill="#1B0A13" stroke="#701A3D"/>
- <circle cx="455" cy="155" r="40" fill="#451126" stroke="url(#medal)" stroke-width="3"/><path d="M432 155L448 170L480 136" fill="none" stroke="#F8F0F3" stroke-width="5" stroke-linecap="round"/>
- <text class="mono" x="455" y="222" text-anchor="middle" font-size="15" fill="#E5B5C7">PAIR EXTRAORDINAIRE</text>
+<g class="in d2">
+ <rect class="tile" x="342" y="125" width="260" height="210" rx="14"/>
+ <circle cx="472" cy="205" r="54" fill="#451126" stroke="url(#rec-metal)" stroke-width="3"/>
+ <circle cx="472" cy="205" r="43" fill="none" stroke="#C77B9B" stroke-dasharray="3 7"/>
+ <path d="M445 205L463 222L500 181" fill="none" stroke="#F8F0F3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <text class="mono" x="472" y="294" text-anchor="middle" font-size="14" letter-spacing="1" fill="#E5B5C7">PAIR EXTRAORDINAIRE</text>
+ <text class="mono" x="472" y="317" text-anchor="middle" font-size="10" fill="#B6A3AC">GITHUB ACHIEVEMENT</text>
 </g>
-<g class="card d3">
- <rect x="610" y="90" width="250" height="170" rx="14" fill="#1B0A13" stroke="#701A3D"/>
- <circle cx="735" cy="155" r="40" fill="#451126" stroke="url(#medal)" stroke-width="3"/><text class="serif" x="735" y="170" text-anchor="middle" font-size="38" fill="#F8F0F3">Y</text>
- <text class="mono" x="735" y="222" text-anchor="middle" font-size="15" fill="#E5B5C7">YOLO</text>
+<g class="in d3">
+ <rect class="tile" x="632" y="125" width="260" height="210" rx="14"/>
+ <circle cx="762" cy="205" r="54" fill="#451126" stroke="url(#rec-metal)" stroke-width="3"/>
+ <circle cx="762" cy="205" r="43" fill="none" stroke="#C77B9B" stroke-dasharray="3 7"/>
+ <text class="serif" x="762" y="220" text-anchor="middle" font-size="43" fill="#F8F0F3">Y</text>
+ <text class="mono" x="762" y="294" text-anchor="middle" font-size="16" letter-spacing="1.5" fill="#E5B5C7">YOLO</text>
+ <text class="mono" x="762" y="317" text-anchor="middle" font-size="10" fill="#B6A3AC">GITHUB ACHIEVEMENT</text>
 </g>
-<g class="card d4">
- <rect x="890" y="90" width="250" height="170" rx="14" fill="#1B0A13" stroke="#701A3D"/>
- <circle cx="1015" cy="155" r="40" fill="#451126" stroke="url(#medal)" stroke-width="3"/><text class="serif" x="1015" y="170" text-anchor="middle" font-size="38" fill="#F8F0F3">Q</text>
- <text class="mono" x="1015" y="222" text-anchor="middle" font-size="15" fill="#E5B5C7">QUICKDRAW</text>
+<g class="in d4">
+ <rect class="tile" x="922" y="125" width="226" height="210" rx="14"/>
+ <circle cx="1035" cy="205" r="54" fill="#451126" stroke="url(#rec-metal)" stroke-width="3"/>
+ <circle cx="1035" cy="205" r="43" fill="none" stroke="#C77B9B" stroke-dasharray="3 7"/>
+ <text class="serif" x="1035" y="220" text-anchor="middle" font-size="43" fill="#F8F0F3">Q</text>
+ <text class="mono" x="1035" y="294" text-anchor="middle" font-size="16" letter-spacing="1.5" fill="#E5B5C7">QUICKDRAW</text>
+ <text class="mono" x="1035" y="317" text-anchor="middle" font-size="10" fill="#B6A3AC">GITHUB ACHIEVEMENT</text>
 </g>
-<path d="M60 298H1140" stroke="#701A3D"/>
-<text class="mono" x="62" y="335" font-size="12" letter-spacing="2" fill="#C77B9B">EDUCATION</text>
-<text class="serif" x="62" y="377" font-size="27" fill="#F8F0F3">Diploma in Electronics &amp; Telecommunication</text>
-<text class="mono" x="1128" y="375" font-size="14" text-anchor="end" fill="#E5B5C7">COMPLETED</text>
-<text class="serif" x="62" y="410" font-size="22" fill="#B6A3AC">Bachelor of Computer Applications · In progress</text>
+<path d="M52 367H1148" stroke="#701A3D"/>
+<text class="mono" x="52" y="399" font-size="11" letter-spacing="1.2" fill="#B6A3AC">VIEW THE LIVE ACHIEVEMENT LIST ON GITHUB · BADGES CAN CHANGE AS THE PROFILE EVOLVES</text>
 </svg>
