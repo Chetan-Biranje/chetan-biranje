@@ -1,6 +1,15 @@
-<a href="https://chetanbiranje.vercel.app/">
-  <img src="assets/shadex-v3/hero.svg" width="100%" alt="ShadeX — Chetan Biranje, Cybersecurity Researcher. Web and API Security, AppSec, DevSecOps and DFIR.">
-</a>
+<table>
+  <tr>
+    <td width="76%" valign="middle">
+      <a href="https://chetanbiranje.vercel.app/">
+        <img src="assets/shadex-v3/hero.svg" width="100%" alt="ShadeX — Chetan Biranje, Cybersecurity Researcher. Web and API Security, AppSec, DevSecOps and DFIR.">
+      </a>
+    </td>
+    <td width="24%" align="center" valign="middle">
+      <img src="https://avatars.githubusercontent.com/u/270636087?v=4" width="180" alt="Chetan Biranje profile photo">
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://chetanbiranje.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-chetanbiranje.vercel.app-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=vercel" alt="Portfolio website"></a>
@@ -37,7 +46,7 @@
 
 <img src="assets/shadex-v3/title-commits.svg" width="100%" alt="05 Commit log — A year of building.">
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Chetan-Biranje&bg_color=190B12&color=B6A3AC&line=C77B9B&point=E5B5C7&area=true&hide_border=true" width="100%" alt="ShadeX GitHub contribution activity graph in the burgundy and rose profile palette.">
+  <img src="assets/shadex-v3/activity-overview.svg" width="100%" alt="Live GitHub contribution calendar and public repository statistics for Chetan Biranje, refreshed daily by GitHub Actions.">
 </p>
 <p align="center">
   <picture>
@@ -47,9 +56,7 @@
   </picture>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Chetan-Biranje&show_icons=true&hide_rank=true&hide_border=true&border_radius=16&bg_color=190B12&title_color=E5B5C7&text_color=B6A3AC&icon_color=C77B9B&custom_title=GitHub%20at%20a%20glance" width="430" alt="GitHub statistics for Chetan-Biranje">
-</p>
+
 
 <img src="assets/shadex-v3/title-credentials.svg" width="100%" alt="06 Education and learning — Foundations, practice and progression.">
 <img src="assets/shadex-v3/credentials.svg" width="100%" alt="Education: Diploma in Electronics and Telecommunication completed; Bachelor of Computer Applications in progress. Current learning: Web and API Security, AppSec, DevSecOps and DFIR.">
