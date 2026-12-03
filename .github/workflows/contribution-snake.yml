@@ -21,8 +21,8 @@ jobs:
         with:
           github_user_name: Chetan-Biranje
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%23E5B5C7&color_dots=%231C0C15,%23451126,%23701A3D,%23A12556,%23E5B5C7
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23E5B5C7&color_dots=%231C0C15,%23451126,%23701A3D,%23A12556,%23E5B5C7
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
